@@ -359,6 +359,19 @@
   },
   {
     "shop_name": "BİM",
+    "catalog_name": "Aktüel",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "cover_img": "aktuel/bim_afisler/aktuel/15_aralik_sali/sayfa_01.jpg",
+    "pages": [
+      "aktuel/bim_afisler/aktuel/15_aralik_sali/sayfa_01.jpg",
+      "aktuel/bim_afisler/aktuel/15_aralik_sali/sayfa_02.jpg",
+      "aktuel/bim_afisler/aktuel/15_aralik_sali/sayfa_03.jpg",
+      "aktuel/bim_afisler/aktuel/15_aralik_sali/sayfa_04.jpg"
+    ]
+  },
+  {
+    "shop_name": "BİM",
     "catalog_name": "Eve Teslim",
     "start_date": "2026-11-25",
     "end_date": null,
