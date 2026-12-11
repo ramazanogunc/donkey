@@ -2,21 +2,11 @@
   {
     "shop_name": "A101",
     "catalog_name": "10 TL ve Üzeri Alışverişlerinizde",
-    "start_date": "2026-11-28",
-    "end_date": null,
-    "cover_img": "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/28_kasim/sayfa_01.jpg",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-18",
+    "cover_img": "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/12_18_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/28_kasim/sayfa_01.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "10 TL ve Üzeri Alışverişlerinizde",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-11",
-    "cover_img": "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/5_11_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/5_11_aralik/sayfa_01.jpg"
+      "aktuel/a101_afisler/10tl_ve_uzeri_alisverislerinizde/12_18_aralik/sayfa_01.jpg"
     ]
   },
   {
@@ -59,6 +49,30 @@
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/3_aralik/sayfa_11.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/3_aralik/sayfa_12.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/3_aralik/sayfa_13.jpg"
+    ]
+  },
+  {
+    "shop_name": "A101",
+    "catalog_name": "Aldın Aldın Bu Hafta",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "cover_img": "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_03.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_04.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_05.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_06.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_07.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_08.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_09.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_10.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_11.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_12.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_13.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_14.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/10_aralik/sayfa_15.jpg"
     ]
   },
   {
@@ -159,75 +173,49 @@
   },
   {
     "shop_name": "A101",
-    "catalog_name": "Artı",
-    "start_date": "2026-11-28",
+    "catalog_name": "Aldın Aldın Gelecek Hafta",
+    "start_date": "2026-12-17",
     "end_date": null,
-    "cover_img": "aktuel/a101_afisler/arti/28_kasim/sayfa_01.jpg",
+    "cover_img": "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/a101_afisler/arti/28_kasim/sayfa_01.jpg"
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_03.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_04.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_05.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_06.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_07.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_08.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_09.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_10.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_11.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_12.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_13.jpg"
     ]
   },
   {
     "shop_name": "A101",
     "catalog_name": "Artı",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-11",
-    "cover_img": "aktuel/a101_afisler/arti/5_11_aralik/sayfa_01.jpg",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-18",
+    "cover_img": "aktuel/a101_afisler/arti/12_18_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/a101_afisler/arti/5_11_aralik/sayfa_01.jpg",
-      "aktuel/a101_afisler/arti/5_11_aralik/sayfa_02.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "Artının Yıldızları",
-    "start_date": "2026-11-25",
-    "end_date": "2026-11-28",
-    "cover_img": "aktuel/a101_afisler/artinin_yildizlari/25_28_kasim/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/artinin_yildizlari/25_28_kasim/sayfa_01.jpg"
+      "aktuel/a101_afisler/arti/12_18_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/arti/12_18_aralik/sayfa_02.jpg"
     ]
   },
   {
     "shop_name": "A101",
     "catalog_name": "Haftanın Yıldızları",
-    "start_date": "2026-11-28",
-    "end_date": null,
-    "cover_img": "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_01.jpg",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-18",
+    "cover_img": "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_01.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_02.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_03.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_04.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_05.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_06.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/28_kasim/sayfa_07.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "Haftanın Yıldızları",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-11",
-    "cover_img": "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_01.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_02.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_03.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_04.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_05.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_06.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/5_11_aralik/sayfa_07.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "Pati Bu Hafta",
-    "start_date": "2026-11-26",
-    "end_date": null,
-    "cover_img": "aktuel/a101_afisler/pati_bu_hafta/26_kasim/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/pati_bu_hafta/26_kasim/sayfa_01.jpg"
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_03.jpg",
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_04.jpg",
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_05.jpg"
     ]
   },
   {
@@ -248,28 +236,6 @@
     "cover_img": "aktuel/a101_afisler/pati_bu_hafta/10_aralik/sayfa_01.jpg",
     "pages": [
       "aktuel/a101_afisler/pati_bu_hafta/10_aralik/sayfa_01.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "Tazenin Yıldızları",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-29",
-    "cover_img": "aktuel/a101_afisler/tazenin_yildizlari/26_29_kasim/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/tazenin_yildizlari/26_29_kasim/sayfa_01.jpg",
-      "aktuel/a101_afisler/tazenin_yildizlari/26_29_kasim/sayfa_02.jpg"
-    ]
-  },
-  {
-    "shop_name": "A101",
-    "catalog_name": "Tazenin Yıldızları",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-06",
-    "cover_img": "aktuel/a101_afisler/tazenin_yildizlari/3_6_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/a101_afisler/tazenin_yildizlari/3_6_aralik/sayfa_01.jpg",
-      "aktuel/a101_afisler/tazenin_yildizlari/3_6_aralik/sayfa_02.jpg"
     ]
   },
   {
@@ -464,32 +430,12 @@
   {
     "shop_name": "BİM",
     "catalog_name": "İndirim",
-    "start_date": "2026-03-24",
-    "end_date": "2026-12-31",
-    "cover_img": "aktuel/bim_afisler/indirim/24_mart_31_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/bim_afisler/indirim/24_mart_31_aralik/sayfa_01.jpg"
-    ]
-  },
-  {
-    "shop_name": "BİM",
-    "catalog_name": "İndirim",
     "start_date": "2026-11-20",
     "end_date": "2026-12-20",
     "cover_img": "aktuel/bim_afisler/indirim/20_kasim_20_aralik/sayfa_01.jpg",
     "pages": [
       "aktuel/bim_afisler/indirim/20_kasim_20_aralik/sayfa_01.jpg",
       "aktuel/bim_afisler/indirim/20_kasim_20_aralik/sayfa_02.jpg"
-    ]
-  },
-  {
-    "shop_name": "BİM",
-    "catalog_name": "İndirim",
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-04",
-    "cover_img": "aktuel/bim_afisler/indirim/28_kasim_04_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/bim_afisler/indirim/28_kasim_04_aralik/sayfa_01.jpg"
     ]
   },
   {
@@ -526,26 +472,6 @@
   {
     "shop_name": "BİM",
     "catalog_name": "İndirim",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-07",
-    "cover_img": "aktuel/bim_afisler/indirim/04_07_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/bim_afisler/indirim/04_07_aralik/sayfa_01.jpg"
-    ]
-  },
-  {
-    "shop_name": "BİM",
-    "catalog_name": "İndirim",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-11",
-    "cover_img": "aktuel/bim_afisler/indirim/05_11_aralik/sayfa_01.jpg",
-    "pages": [
-      "aktuel/bim_afisler/indirim/05_11_aralik/sayfa_01.jpg"
-    ]
-  },
-  {
-    "shop_name": "BİM",
-    "catalog_name": "İndirim",
     "start_date": "2026-12-11",
     "end_date": "2026-12-14",
     "cover_img": "aktuel/bim_afisler/indirim/11_14_aralik/sayfa_01.jpg",
@@ -558,29 +484,35 @@
     ]
   },
   {
-    "shop_name": "ŞOK",
-    "catalog_name": "Hafta Sonu Fırsatları",
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-01",
-    "cover_img": "aktuel/sok_afisler/hafta_sonu_firsatlari/28_kasim_1_aralik_2026/sayfa_01.jpg",
+    "shop_name": "BİM",
+    "catalog_name": "İndirim",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "cover_img": "aktuel/bim_afisler/indirim/12_13_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/sok_afisler/hafta_sonu_firsatlari/28_kasim_1_aralik_2026/sayfa_01.jpg",
-      "aktuel/sok_afisler/hafta_sonu_firsatlari/28_kasim_1_aralik_2026/sayfa_02.jpg",
-      "aktuel/sok_afisler/hafta_sonu_firsatlari/28_kasim_1_aralik_2026/sayfa_03.jpg",
-      "aktuel/sok_afisler/hafta_sonu_firsatlari/28_kasim_1_aralik_2026/sayfa_04.jpg"
+      "aktuel/bim_afisler/indirim/12_13_aralik/sayfa_01.jpg"
     ]
   },
   {
-    "shop_name": "ŞOK",
-    "catalog_name": "Haftanın Fırsatları",
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-01",
-    "cover_img": "aktuel/sok_afisler/haftanin_firsatlari/28_kasim_1_aralik_2026/sayfa_01.jpg",
+    "shop_name": "BİM",
+    "catalog_name": "İndirim",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-18",
+    "cover_img": "aktuel/bim_afisler/indirim/12_18_aralik/sayfa_01.jpg",
     "pages": [
-      "aktuel/sok_afisler/haftanin_firsatlari/28_kasim_1_aralik_2026/sayfa_01.jpg",
-      "aktuel/sok_afisler/haftanin_firsatlari/28_kasim_1_aralik_2026/sayfa_02.jpg",
-      "aktuel/sok_afisler/haftanin_firsatlari/28_kasim_1_aralik_2026/sayfa_03.jpg",
-      "aktuel/sok_afisler/haftanin_firsatlari/28_kasim_1_aralik_2026/sayfa_04.jpg"
+      "aktuel/bim_afisler/indirim/12_18_aralik/sayfa_01.jpg",
+      "aktuel/bim_afisler/indirim/12_18_aralik/sayfa_02.jpg"
+    ]
+  },
+  {
+    "shop_name": "BİM",
+    "catalog_name": "İndirim",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-14",
+    "cover_img": "aktuel/bim_afisler/indirim/12_14_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/bim_afisler/indirim/12_14_aralik/sayfa_01.jpg",
+      "aktuel/bim_afisler/indirim/12_14_aralik/sayfa_02.jpg"
     ]
   },
   {
