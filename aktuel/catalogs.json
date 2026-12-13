@@ -201,7 +201,8 @@
     "cover_img": "aktuel/a101_afisler/arti/12_18_aralik/sayfa_01.jpg",
     "pages": [
       "aktuel/a101_afisler/arti/12_18_aralik/sayfa_01.jpg",
-      "aktuel/a101_afisler/arti/12_18_aralik/sayfa_02.jpg"
+      "aktuel/a101_afisler/arti/12_18_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/arti/12_18_aralik/sayfa_03.jpg"
     ]
   },
   {
@@ -215,7 +216,8 @@
       "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_02.jpg",
       "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_03.jpg",
       "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_04.jpg",
-      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_05.jpg"
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_05.jpg",
+      "aktuel/a101_afisler/haftanin_yildizlari/12_18_aralik/sayfa_06.jpg"
     ]
   },
   {
@@ -385,6 +387,18 @@
       "aktuel/bim_afisler/aktuel/18_aralik_cuma/sayfa_02.jpg",
       "aktuel/bim_afisler/aktuel/18_aralik_cuma/sayfa_03.jpg",
       "aktuel/bim_afisler/aktuel/18_aralik_cuma/sayfa_04.jpg"
+    ]
+  },
+  {
+    "shop_name": "BİM",
+    "catalog_name": "Aktüel",
+    "start_date": "2026-12-20",
+    "end_date": null,
+    "cover_img": "aktuel/bim_afisler/aktuel/20_aralik_pazar/sayfa_01.jpg",
+    "pages": [
+      "aktuel/bim_afisler/aktuel/20_aralik_pazar/sayfa_01.jpg",
+      "aktuel/bim_afisler/aktuel/20_aralik_pazar/sayfa_02.jpg",
+      "aktuel/bim_afisler/aktuel/20_aralik_pazar/sayfa_03.jpg"
     ]
   },
   {
