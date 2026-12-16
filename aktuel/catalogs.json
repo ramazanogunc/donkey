@@ -597,6 +597,24 @@
   },
   {
     "shop_name": "ŞOK",
+    "catalog_name": "Haftanın Fırsatları",
+    "start_date": "2027-12-16",
+    "end_date": "2028-01-05",
+    "cover_img": "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_01.jpg",
+    "pages": [
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_01.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_02.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_03.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_04.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_05.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_06.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_07.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_08.jpg",
+      "aktuel/sok_afisler/haftanin_firsatlari/16_aralik_2026_5_ocak_2027/sayfa_09.jpg"
+    ]
+  },
+  {
+    "shop_name": "ŞOK",
     "catalog_name": "Hosgeldin 2025 Gecen Senenin Aralik Fiyatlari",
     "start_date": "2026-12-01",
     "end_date": "2026-12-31",
