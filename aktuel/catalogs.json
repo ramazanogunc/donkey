@@ -128,6 +128,24 @@
   },
   {
     "shop_name": "A101",
+    "catalog_name": "Aldın Aldın Ekstra Bu Hafta",
+    "start_date": "2026-12-17",
+    "end_date": null,
+    "cover_img": "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_03.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_04.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_05.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_06.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_07.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_08.jpg",
+      "aktuel/a101_afisler/aldin_aldin_ekstra_bu_hafta/17_aralik/sayfa_09.jpg"
+    ]
+  },
+  {
+    "shop_name": "A101",
     "catalog_name": "Aldın Aldın Gelecek Hafta",
     "start_date": "2026-12-03",
     "end_date": null,
@@ -190,7 +208,9 @@
       "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_10.jpg",
       "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_11.jpg",
       "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_12.jpg",
-      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_13.jpg"
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_13.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_14.jpg",
+      "aktuel/a101_afisler/aldin_aldin_gelecek_hafta/17_aralik/sayfa_15.jpg"
     ]
   },
   {
@@ -242,6 +262,16 @@
   },
   {
     "shop_name": "A101",
+    "catalog_name": "Pati Bu Hafta",
+    "start_date": "2026-12-17",
+    "end_date": null,
+    "cover_img": "aktuel/a101_afisler/pati_bu_hafta/17_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/a101_afisler/pati_bu_hafta/17_aralik/sayfa_01.jpg"
+    ]
+  },
+  {
+    "shop_name": "A101",
     "catalog_name": "Tazenin Yıldızları",
     "start_date": "2026-12-10",
     "end_date": "2026-12-13",
@@ -249,6 +279,17 @@
     "pages": [
       "aktuel/a101_afisler/tazenin_yildizlari/10_13_aralik/sayfa_01.jpg",
       "aktuel/a101_afisler/tazenin_yildizlari/10_13_aralik/sayfa_02.jpg"
+    ]
+  },
+  {
+    "shop_name": "A101",
+    "catalog_name": "Tazenin Yıldızları",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-20",
+    "cover_img": "aktuel/a101_afisler/tazenin_yildizlari/17_20_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/a101_afisler/tazenin_yildizlari/17_20_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/tazenin_yildizlari/17_20_aralik/sayfa_02.jpg"
     ]
   },
   {
