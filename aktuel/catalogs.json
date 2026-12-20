@@ -96,6 +96,7 @@
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_02.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_03.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_04.jpg",
+      "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_05.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_06.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_07.jpg",
       "aktuel/a101_afisler/aldin_aldin_bu_hafta/17_aralik/sayfa_08.jpg",
@@ -281,6 +282,18 @@
       "aktuel/a101_afisler/arti/12_18_aralik/sayfa_01.jpg",
       "aktuel/a101_afisler/arti/12_18_aralik/sayfa_02.jpg",
       "aktuel/a101_afisler/arti/12_18_aralik/sayfa_03.jpg"
+    ]
+  },
+  {
+    "shop_name": "A101",
+    "catalog_name": "Artı",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-25",
+    "cover_img": "aktuel/a101_afisler/arti/19_25_aralik/sayfa_01.jpg",
+    "pages": [
+      "aktuel/a101_afisler/arti/19_25_aralik/sayfa_01.jpg",
+      "aktuel/a101_afisler/arti/19_25_aralik/sayfa_02.jpg",
+      "aktuel/a101_afisler/arti/19_25_aralik/sayfa_03.jpg"
     ]
   },
   {
